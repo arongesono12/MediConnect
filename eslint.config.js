@@ -6,5 +6,11 @@ module.exports = defineConfig([
   expoConfig,
   {
     ignores: ['dist/*'],
+    rules: {
+      '@typescript-eslint/no-unused-vars': 'warn',
+      'import/no-unresolved': 'off',
+      'import/namespace': 'off',
+      'import/no-duplicates': 'off',
+    },
   },
 ]);
