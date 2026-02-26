@@ -69,7 +69,7 @@ Para personalizar esto más adelante, puedes:
 ## Dependencias Instaladas
 
 ```bash
-npm install @clerk/clerk-expo expo-secure-store
+bun add @clerk/clerk-expo expo-secure-store
 ```
 
 ## Características Implementadas
@@ -122,7 +122,7 @@ Asegúrate de que `EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY` esté configurado en `.env
 ### Error: "Cannot find module '@clerk/clerk-expo'"
 
 ```bash
-npm install @clerk/clerk-expo
+bun add @clerk/clerk-expo
 ```
 
 ### Sesión no persiste
@@ -130,7 +130,7 @@ npm install @clerk/clerk-expo
 Asegúrate de que `expo-secure-store` esté configurado correctamente:
 
 ```bash
-npx expo install expo-secure-store
+bunx expo install expo-secure-store
 ```
 
 ## Recursos
